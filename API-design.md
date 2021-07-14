@@ -1,10 +1,10 @@
 
-# API Version 0.0.1 Documentation :
+ API Version 0.0.1 Documentation :
 ----------------------------------------------
 The API currently has 2 endpoints: register, run. In order to interact with our API endpoints, you must have a permission, this authorization takes the form of a token.
 This token allows API to authenticate the user and is passed through as an Authorization Token in the HTTP header, and this for any request to our API.
 
-## Table of content
+## Table of content
 
 1. [API CALL: shared header ](#shared-header)
 1. [register endpoint](#register-endpoint)
@@ -77,7 +77,8 @@ The API will return all running simulations informations.
     .
   ]
 ```
-### <a name="SimulationsByIdAnchor"></a> SimulationById
+### <a name="SimulationsByIdAnchor"></a> SimulationById
+
 This call to our API requires the following argument:
   - simulationID
 
