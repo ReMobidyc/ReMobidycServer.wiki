@@ -25,8 +25,8 @@ This token allows API to authenticate the user and is passed through as an Autho
 
 ## <a name="shared-header"></a> API CALL: Shared Header
 -------------------------------------
-All call to our API must contain two mandatory information in the HTTP-header. The first one is the **TOKEN**. This token allows our API to authenticate the user made the call, each user will have a different token, and this token will be assigned by the API.  
-The second one is the following information, **Content-Type: application/json**. The API will always respond in JSON.
+
+Each HTTP-header must contain the following mandatory information **Content-Type: application/json**. The API will always respond in JSON.
 
 ## <a name="register-endpoint"></a> Register endpoint
 -----------------------------------
