@@ -5,17 +5,23 @@ The API currently has 2 endpoints: register, run. In order to interact with our 
 This token allows API to authenticate the user and is passed through as an Authorization Token in the HTTP header, and this for any request to our API.
 
 ## Table of content
-1. [Data format definition] (#Data-definition)
+1. [Data format definition](#Data-definition)
 1. [API CALL: shared header ](#shared-header)
 1. [register endpoint](#register-endpoint)
 1. [run endpoint](#run-endpoint)
 
-## <a name ="Data-definition"></a> Data format definition
+## <a name ="data-definition"></a> Data format definition
 
 
-| Method        | Path           | Description  |
-| ------------- |:-------------:| -----:|
-|  POST   | /api/v0/register | Allow user to register a simulation |
+| name        | type           | length  | description |
+| ------------- |:-------------:| -----:| ----|
+|  username   | string | no limit | name of the client user |
+|  model   | string | no limit | the name of the simulation model|
+|  progress   | float | [0.0,1.0] | running simulation progress from 0.0 to 1.0|
+|  runId   | string | 8 | the running simulation id which is unique for each running simulation|
+|  token   | string | 32 | a random string which allows API to authenticate the client user|
+|  host   | string | no limit | the hostname where the simulation is running|
+
 
 ## <a name="shared-header"></a> API CALL: Shared Header
 -------------------------------------
