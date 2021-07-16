@@ -33,7 +33,7 @@ The second one is the following information, **Content-Type: application/json**.
 
 | Method        | Path           | Description  |
 | ------------- |:-------------:| -----:|
-|  POST   | /api/v0/register | Allow user to register a simulation |
+|  POST   | /api/register | Allow user to register a simulation |
 
 
 This call to the API requires the following arguments:
@@ -62,10 +62,10 @@ The response data will be in the following format:
 
 |Name | Method        | Path           | Description  |
 |----| ------------- |:-------------:| ---------- |
-|[simulations](#SimulationsAnchor)|  GET   | /api/v0/runs | Return the list of all simulations |
-|[simulationById](#SimulationsByIdAnchor)| GET |/api/v0/:runID |Return information on a specific run designed by the runID argument|
-|[refresh](#RefreshAnchor)| PUT |/api/v0/:runID |Refresh state of a running simulation|
-|[delete](#DeleteAnchor)| DELETE |/api/v0/:runID |Delete a specific simulation|
+|[simulations](#SimulationsAnchor)|  GET   | /api/runs | Return the list of all simulations |
+|[simulationById](#SimulationsByIdAnchor)| GET |/api/:runID |Return information on a specific run designed by the runID argument|
+|[refresh](#RefreshAnchor)| PUT |/api/:runID |Refresh state of a running simulation|
+|[delete](#DeleteAnchor)| DELETE |/api/:runID |Delete a specific simulation|
 
 ### <a name="SimulationsAnchor"></a>Simulations
 The API will return all running simulations informations.
