@@ -62,25 +62,25 @@ The response data will be in the following format:
 
 |Name | Method        | Path           | Description  |
 |----| ------------- |:-------------:| ---------- |
-|[simulations](#SimulationsAnchor)|  GET   | /api/runs | Return the list of all simulations |
-|[simulationById](#SimulationsByIdAnchor)| GET |/api/:runID |Return information on a specific run designed by the runID argument|
-|[refresh](#RefreshAnchor)| PUT |/api/:runID |Refresh state of a running simulation|
+|[listing](#ListingAnchor)|  GET   | /api/runs | Return the list of all simulations |
+|[read](#ReadAnchor)| GET |/api/:runID |Return information on a specific run designed by the runID argument|
+|[update](#UpdateAnchor)| PUT |/api/:runID |Refresh state of a running simulation|
 |[delete](#DeleteAnchor)| DELETE |/api/:runID |Delete a specific simulation|
 
-### <a name="SimulationsAnchor"></a>Simulations
+### <a name="ListingAnchor"></a> Listing
 The API will return all running simulations informations.
 
 ```json
   [
     {
-     "user":          <string>,
+     "username":      <string>,
      "model":         <string>,
      "progress":      <float>,
      "runId":         <string>
     },
 
     {
-      "user":         <string>,
+      "username":     <string>,
       "model":        <string>,
       "progress":     <float>,
       "runId":        <string>
@@ -90,10 +90,7 @@ The API will return all running simulations informations.
     .
   ]
 ```
-### <a name="SimulationsByIdAnchor"></a> SimulationById
-
-This call to our API requires the following argument:
-  - simulationID
+### <a name="ReadAnchor"></a> Read
 
 The API will return all the information of a specific running simulation.
 Example with the call : /run/1223
@@ -101,7 +98,7 @@ Example with the call : /run/1223
 
   [
     {
-      "user":          <string>,
+      "username":          <string>,
       "model":         <string>,
       "progress":      <float>,
       "runId":         <string> -> 1223  
@@ -109,36 +106,13 @@ Example with the call : /run/1223
   ]
 
 ```
-### <a name="RefreshAnchor"></a>Refresh
+### <a name="UpdateAnchor"></a> Update
 
 This call to our API requires the following argument:
-  - simulationID
-
-The API will return the state of the specified simulation and the authentication token.
-
-```json
-  [
-    {
-      "user":         <string>,
-      "model":        <string>,
-      "progress":     <float>,
-      "runId":        <string>,
-      "token":        <string>
-    }
-  ]
-```
+  - progress 
+  - token 
 
 ### <a name="DeleteAnchor"></a>Delete
 This call to our API requires the following argument:
-  - simulationID
+  - token
 
-The API will return the simulationID and the use authentication token.
-
-```json
-  [
-    {
-      "simulationID": <integer>,
-      "token":        <integer>      
-    }
-  ]
-```
