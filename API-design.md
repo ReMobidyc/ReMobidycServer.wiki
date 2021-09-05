@@ -17,7 +17,7 @@ This token allows API to authenticate the user and is passed through as an Autho
 | ------------- |:-------------:| -----:| ----|
 |  username   | string | no limit | name of the client user |
 |  model   | string | no limit | the name of the simulation model|
-|  progress   | integer | [0,100] | running simulation progress from 0.0 to 1.0|
+|  progress   | integer | [0,100] | running simulation progress from 0 to 100|
 |  runId   | string | 8 | the running simulation id which is unique for each running simulation|
 |  token   | string | 32 | a random string which allows API to authenticate the client user|
 |  host   | string | no limit | the hostname where the simulation is running|
